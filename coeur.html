@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Je t’aime ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="heart-container"></div>
+
+<h1 id="big-heart">❤️</h1>
+
+<div id="love-languages">
+    <p>Je t’aime</p>
+    <p>I love you</p>
+    <p>Te amo</p>
+    <p>Ti amo</p>
+    <p>Ich liebe dich</p>
+    <p>Aishiteru</p>
+    <p>Saranghae</p>
+    <p>Eu te amo</p>
+    <p>Te iubesc</p>
+    <p>Я тебя люблю</p>
+    <p>Σ' αγαπώ</p>
+    <p>Ik hou van jou</p>
+    <p>Mi amas vin</p>
+    <p>Ngiyakuthanda</p>
+    <p>Wo ai ni</p>
+</div>
+
+<script>
+const container = document.getElementById("heart-container");
+
+for (let i = 0; i < 80; i++) {
+    const heart = document.createElement("div");
+    heart.classList.add("small-heart");
+    heart.innerHTML = "💖";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.bottom = "0px";
+    heart.style.animationDelay = Math.random() * 3 + "s";
+    container.appendChild(heart);
+}
+
+setTimeout(() => {
+    document.getElementById("big-heart").style.opacity = "1";
+    document.getElementById("love-languages").style.opacity = "1";
+}, 4000);
+</script>
+
+</body>
+</html>
